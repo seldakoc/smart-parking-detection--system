@@ -19,7 +19,7 @@ from PIL import Image, ImageDraw, ImageOps
 from torchvision.ops import nms
 
 IMAGE_SIZE = 960
-CONFIDENCE = 0.35  # chosen on the ACPDS validation photos
+CONFIDENCE = 0.40  # chosen on the ACPDS validation photos
 MAX_DETECTIONS = 300
 NMS_IOU = 0.5
 TILE_OVERLAP = 0.25

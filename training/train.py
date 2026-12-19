@@ -95,14 +95,17 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--data-root", type=Path, default=ROOT / "yolo_tiles")
     ap.add_argument("--weights", default=str(ROOT / "yolo11n-seg.pt"),
-                    help="generic COCO weights; STDbest.pt is overfitted to three cameras and is a poor start")
+                    help="generic COCO weights; to continue from STDbest.pt also pass --lr")
     ap.add_argument("--epochs", type=int, default=15)
     ap.add_argument("--batch", type=int, default=8)
+    ap.add_argument("--lr", type=float, default=None,
+                    help="use about 2e-4 to continue from a trained model; the automatic rate wipes it out")
     ap.add_argument("--runs", type=Path, default=ROOT / "runs")
     ap.add_argument("--name", default="tiles_yolo11n")
     ap.add_argument("--preflight", action="store_true")
     ap.add_argument("--resume", action="store_true")
     args = ap.parse_args()
+    args.data_root = args.data_root.resolve()
 
     guard, report = Guard(), args.runs / f"preflight_b{args.batch}.json"
     if args.resume:
@@ -123,6 +126,7 @@ def main():
         workers=2,
         seed=42,
         patience=6,
+        **({"optimizer": "AdamW", "lr0": args.lr, "momentum": 0.9, "warmup_bias_lr": 0.0} if args.lr else {}),
         cos_lr=True,
         max_det=300,
         mosaic=0.0,  # mosaic would multiply the spaces per sample by up to 4

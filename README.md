@@ -60,7 +60,7 @@ the earlier PKLot-only model. Current inference settings:
 | --- | ---: |
 | Image size | `960` |
 | Tiled inference | on for large photos ("Detailed analysis") |
-| Confidence threshold | `0.35` |
+| Confidence threshold | `0.40` |
 | Maximum detections | `300` |
 | Free-space class | `0` |
 | Occupied-space class | `1` |
