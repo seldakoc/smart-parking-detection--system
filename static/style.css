@@ -242,3 +242,7 @@ footer { padding: 18px 0; border-top: 1px solid var(--border); color: var(--mute
   .button { width: 100%; }
   .panel-heading { align-items: flex-start; flex-direction: column; }
 }
+
+.option-toggle { display: flex; gap: 10px; align-items: flex-start; margin: 16px 0 0; font-size: 0.9rem; color: var(--muted); cursor: pointer; text-align: left; }
+.option-toggle input { margin-top: 3px; accent-color: var(--accent); }
+.option-toggle strong { display: block; color: var(--text); font-weight: 600; }
