@@ -57,6 +57,10 @@
               <span>Ready for analysis</span>
             </div>
             <img id="preview-image" alt="Selected parking lot photo">
+            <label class="option-toggle">
+              <input id="detailed-input" type="checkbox" checked>
+              <span><strong>Detailed analysis</strong> Also scans the photo in high-resolution sections to find small or distant spaces. Slower.</span>
+            </label>
             <button id="analyze-button" class="button primary analyze-button" type="button">Analyze photo</button>
           </div>
 
@@ -81,7 +85,7 @@
             <div><span class="legend-color free"></span> Free space</div>
             <div><span class="legend-color occupied"></span> Occupied space</div>
           </div>
-          <div class="model-note"><strong>YOLO11n-seg</strong><span>Runs locally on this computer</span></div>
+          <div class="model-note"><strong>YOLO11n-seg</strong><span>Trained on PKLot, CNRPark-EXT and ACPDS · Runs locally</span></div>
         </aside>
       </div>
 

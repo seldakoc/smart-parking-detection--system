@@ -13,6 +13,7 @@ const statusMessage = document.querySelector("#status-message");
 const resultPanel = document.querySelector("#result-panel");
 const resultImage = document.querySelector("#result-image");
 const downloadLink = document.querySelector("#download-link");
+const detailedInput = document.querySelector("#detailed-input");
 
 let selectedFile = null;
 let cameraStream = null;
@@ -60,6 +61,7 @@ analyzeButton.addEventListener("click", async () => {
 
   const data = new FormData();
   data.append("photo", selectedFile, selectedFile.name);
+  data.append("detailed", detailedInput.checked ? "1" : "0");
 
   try {
     const response = await fetch("/api/analyze", { method: "POST", body: data });

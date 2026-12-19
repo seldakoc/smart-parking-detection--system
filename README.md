@@ -52,12 +52,15 @@ estimated from fixed values or entered manually.
 The included `STDbest.pt` file is the custom-trained YOLO11n-seg model used by
 the application. It is loaded directly from the project root.
 
-Inference settings are kept consistent with the project test notebook:
+The model was retrained on 640 px tiles from PKLot, CNRPark-EXT and ACPDS; see
+[training/README.md](training/README.md). The notebooks and `outputs/` describe
+the earlier PKLot-only model. Current inference settings:
 
 | Setting | Value |
 | --- | ---: |
-| Image size | `768` |
-| Confidence threshold | `0.25` |
+| Image size | `960` |
+| Tiled inference | on for large photos ("Detailed analysis") |
+| Confidence threshold | `0.35` |
 | Maximum detections | `300` |
 | Free-space class | `0` |
 | Occupied-space class | `1` |
@@ -73,7 +76,10 @@ smart-parking-detection--system/
 ├── README.md
 ├── requirements.txt
 ├── app.py
+├── parking_infer.py
 ├── STDbest.pt
+├── training/
+│   └── dataset, training and evaluation scripts
 ├── templates/
 │   └── index.html
 ├── static/

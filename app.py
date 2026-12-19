@@ -2,12 +2,15 @@ from __future__ import annotations
 
 import base64
 import io
-from collections import Counter
+import os
+import threading
 from pathlib import Path
 
 from flask import Flask, jsonify, render_template, request
-from PIL import Image, ImageDraw, UnidentifiedImageError
+from PIL import Image, UnidentifiedImageError
 from ultralytics import YOLO
+
+import parking_infer
 
 
 BASE_DIR = Path(__file__).resolve().parent
@@ -24,6 +27,9 @@ if not MODEL_PATH.is_file():
 
 # Load the trained model once when the Flask process starts.
 model = YOLO(str(MODEL_PATH))
+device = parking_infer.best_device()
+# The model is shared between request threads; run one analysis at a time.
+model_lock = threading.Lock()
 
 
 @app.get("/")
@@ -51,21 +57,18 @@ def analyze_photo():
                 return error_response("Please upload a JPG, PNG, or WebP image.", 400)
             source.verify()
         with Image.open(io.BytesIO(image_bytes)) as source:
-            photo = source.convert("RGBA")
+            # Phone photos store their rotation in EXIF; analyse them upright.
+            photo = parking_infer.upright(source).convert("RGB")
     except (UnidentifiedImageError, OSError, ValueError):
         return error_response("The selected file is not a readable image.", 400)
 
+    # "Detailed analysis" also scans the photo in overlapping full-resolution tiles.
+    tiled = request.form.get("detailed", "1") != "0"
     try:
-        result = model.predict(
-            source=photo.convert("RGB"),
-            imgsz=768,
-            conf=0.25,
-            max_det=300,
-            verbose=False,
-        )[0]
-        classes = [int(value) for value in result.boxes.cls.tolist()]
-        counts = Counter(classes)
-        rendered = render_masks(photo, result, classes)
+        with model_lock:
+            detections = parking_infer.detect(model, photo, tiled=tiled, device=device)
+        counts = parking_infer.count(detections)
+        rendered = parking_infer.render(photo, detections)
     except Exception:
         app.logger.exception("Photo analysis failed")
         return error_response("The photo could not be analyzed. Please try another image.", 500)
@@ -84,22 +87,6 @@ def analyze_photo():
     )
 
 
-def render_masks(photo: Image.Image, result, classes: list[int]) -> Image.Image:
-    overlay = Image.new("RGBA", photo.size, (0, 0, 0, 0))
-    draw = ImageDraw.Draw(overlay)
-    colors = {0: (31, 180, 90), 1: (220, 55, 55)}
-
-    if result.masks is not None:
-        for class_id, polygon in zip(classes, result.masks.xy):
-            if class_id not in colors or len(polygon) < 3:
-                continue
-            color = colors[class_id]
-            points = [tuple(map(float, point)) for point in polygon]
-            draw.polygon(points, fill=(*color, 72), outline=(*color, 255), width=3)
-
-    return Image.alpha_composite(photo, overlay).convert("RGB")
-
-
 def error_response(message: str, status: int):
     return jsonify({"error": message}), status
 
@@ -110,4 +97,4 @@ def upload_too_large(_error):
 
 
 if __name__ == "__main__":
-    app.run(host="127.0.0.1", port=5000, debug=False)
+    app.run(host="127.0.0.1", port=int(os.environ.get("PORT", "5000")), debug=False)
