@@ -40,6 +40,12 @@ uploads/
 .ipynb_checkpoints/
 .ipython/
 
+# Legacy PKLot notebooks and saved results (kept locally)
+notebooks/
+outputs/training/
+outputs/test/*
+!outputs/test/round2_metrics.png
+
 # Test, coverage, and type-checker caches
 .pytest_cache/
 .coverage
@@ -63,7 +69,7 @@ Desktop.ini
 *.temp
 ~$*
 
-# Ultralytics default run directory (curated results live in outputs/)
+# Ultralytics default run directory
 runs/
 
 # User-uploaded demo photo may contain identifiable vehicles or plates
@@ -72,7 +78,4 @@ outputs/test/uploaded_photo_demo.png
 # Locally generated datasets can be recreated by the notebooks
 dataset/
 
-# Keep these non-sensitive project assets tracked:
-# - notebooks/
-# - outputs/training/
-# - outputs/test/
+# The current Round 2 metrics chart remains tracked.
