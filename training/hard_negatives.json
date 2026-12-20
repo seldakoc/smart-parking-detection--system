@@ -1,0 +1,583 @@
+{
+ "note": "Places reviewed by eye that are certainly not parking spaces. Pixel boxes in yolo_mix/images/train.",
+ "photos": [
+  {
+   "file": "ACPDS__GOPR6661.jpg",
+   "box": [
+    921,
+    578,
+    1176,
+    930
+   ]
+  },
+  {
+   "file": "ACPDS__GOPR0027.jpg",
+   "box": [
+    37,
+    1096,
+    213,
+    1200
+   ]
+  },
+  {
+   "file": "ACPDS__GOPR6656.jpg",
+   "box": [
+    0,
+    580,
+    60,
+    634
+   ]
+  },
+  {
+   "file": "ACPDS__GOPR6620.jpg",
+   "box": [
+    79,
+    519,
+    213,
+    723
+   ]
+  },
+  {
+   "file": "ACPDS__GOPR0112.jpg",
+   "box": [
+    882,
+    0,
+    1125,
+    152
+   ]
+  },
+  {
+   "file": "ACPDS__GOPR0024.jpg",
+   "box": [
+    417,
+    195,
+    540,
+    266
+   ]
+  },
+  {
+   "file": "ACPDS__GOPR6723.jpg",
+   "box": [
+    56,
+    300,
+    136,
+    359
+   ]
+  },
+  {
+   "file": "ACPDS__GOPR6556.jpg",
+   "box": [
+    1319,
+    251,
+    1465,
+    314
+   ]
+  },
+  {
+   "file": "ACPDS__GOPR6566.jpg",
+   "box": [
+    809,
+    996,
+    1455,
+    1200
+   ]
+  },
+  {
+   "file": "ACPDS__GOPR6767.jpg",
+   "box": [
+    0,
+    875,
+    59,
+    962
+   ]
+  },
+  {
+   "file": "ACPDS__GOPR6747.jpg",
+   "box": [
+    0,
+    827,
+    164,
+    1061
+   ]
+  },
+  {
+   "file": "ACPDS__GOPR0025.jpg",
+   "box": [
+    822,
+    954,
+    1269,
+    1200
+   ]
+  },
+  {
+   "file": "ACPDS__GOPR6655.jpg",
+   "box": [
+    611,
+    0,
+    807,
+    73
+   ]
+  },
+  {
+   "file": "ACPDS__GOPR6692.jpg",
+   "box": [
+    0,
+    660,
+    156,
+    907
+   ]
+  },
+  {
+   "file": "ACPDS__GOPR6756.jpg",
+   "box": [
+    285,
+    894,
+    823,
+    1200
+   ]
+  },
+  {
+   "file": "ACPDS__GOPR6764.jpg",
+   "box": [
+    1499,
+    765,
+    1600,
+    980
+   ]
+  },
+  {
+   "file": "ACPDS__GOPR6617.jpg",
+   "box": [
+    1422,
+    384,
+    1496,
+    446
+   ]
+  },
+  {
+   "file": "ACPDS__GOPR6671.jpg",
+   "box": [
+    1414,
+    853,
+    1592,
+    1196
+   ]
+  },
+  {
+   "file": "ACPDS__GOPR0089.jpg",
+   "box": [
+    1444,
+    518,
+    1600,
+    682
+   ]
+  },
+  {
+   "file": "ACPDS__GOPR0038.jpg",
+   "box": [
+    825,
+    987,
+    1075,
+    1200
+   ]
+  },
+  {
+   "file": "ACPDS__GOPR6658.jpg",
+   "box": [
+    721,
+    270,
+    823,
+    308
+   ]
+  },
+  {
+   "file": "ACPDS__GOPR6556.jpg",
+   "box": [
+    1299,
+    262,
+    1464,
+    349
+   ]
+  },
+  {
+   "file": "ACPDS__GOPR6685.jpg",
+   "box": [
+    0,
+    752,
+    105,
+    1041
+   ]
+  },
+  {
+   "file": "ACPDS__GOPR6660.jpg",
+   "box": [
+    311,
+    1009,
+    712,
+    1200
+   ]
+  },
+  {
+   "file": "ACPDS__GOPR6791.jpg",
+   "box": [
+    977,
+    563,
+    1196,
+    798
+   ]
+  },
+  {
+   "file": "ACPDS__GOPR6654.jpg",
+   "box": [
+    1219,
+    0,
+    1450,
+    116
+   ]
+  },
+  {
+   "file": "ACPDS__GOPR6634.jpg",
+   "box": [
+    1064,
+    1011,
+    1485,
+    1200
+   ]
+  },
+  {
+   "file": "ACPDS__GOPR6656.jpg",
+   "box": [
+    0,
+    570,
+    138,
+    658
+   ]
+  },
+  {
+   "file": "ACPDS__GOPR6545.jpg",
+   "box": [
+    694,
+    200,
+    916,
+    412
+   ]
+  },
+  {
+   "file": "ACPDS__GOPR6728.jpg",
+   "box": [
+    4,
+    366,
+    70,
+    462
+   ]
+  },
+  {
+   "file": "ACPDS__GOPR6657.jpg",
+   "box": [
+    1557,
+    1051,
+    1600,
+    1199
+   ]
+  },
+  {
+   "file": "ACPDS__GOPR6545.jpg",
+   "box": [
+    888,
+    673,
+    1249,
+    1036
+   ]
+  },
+  {
+   "file": "ACPDS__GOPR6731.jpg",
+   "box": [
+    336,
+    213,
+    455,
+    313
+   ]
+  },
+  {
+   "file": "ACPDS__GOPR6552.jpg",
+   "box": [
+    599,
+    748,
+    992,
+    1200
+   ]
+  },
+  {
+   "file": "ACPDS__GOPR6634.jpg",
+   "box": [
+    2,
+    620,
+    276,
+    874
+   ]
+  },
+  {
+   "file": "ACPDS__GOPR6682.jpg",
+   "box": [
+    182,
+    642,
+    480,
+    898
+   ]
+  },
+  {
+   "file": "ACPDS__GOPR6751.jpg",
+   "box": [
+    0,
+    420,
+    83,
+    524
+   ]
+  },
+  {
+   "file": "ACPDS__GOPR0024.jpg",
+   "box": [
+    378,
+    174,
+    457,
+    226
+   ]
+  },
+  {
+   "file": "ACPDS__GOPR6801.jpg",
+   "box": [
+    21,
+    633,
+    166,
+    816
+   ]
+  },
+  {
+   "file": "ACPDS__GOPR6604.jpg",
+   "box": [
+    12,
+    460,
+    159,
+    636
+   ]
+  },
+  {
+   "file": "ACPDS__GOPR6551.jpg",
+   "box": [
+    191,
+    219,
+    257,
+    250
+   ]
+  },
+  {
+   "file": "ACPDS__GOPR0097.jpg",
+   "box": [
+    960,
+    295,
+    1158,
+    573
+   ]
+  },
+  {
+   "file": "ACPDS__GOPR6725.jpg",
+   "box": [
+    0,
+    0,
+    294,
+    258
+   ]
+  },
+  {
+   "file": "ACPDS__GOPR6569.jpg",
+   "box": [
+    104,
+    897,
+    466,
+    1199
+   ]
+  },
+  {
+   "file": "ACPDS__GOPR0038.jpg",
+   "box": [
+    353,
+    294,
+    816,
+    747
+   ]
+  }
+ ],
+ "cameras": [
+  {
+   "camera": "PKLot__ufpr05",
+   "box": [
+    0,
+    45,
+    66,
+    122
+   ]
+  },
+  {
+   "camera": "PKLot__ufpr05",
+   "box": [
+    1227,
+    22,
+    1280,
+    88
+   ]
+  },
+  {
+   "camera": "PKLot__pucpr",
+   "box": [
+    1093,
+    123,
+    1137,
+    178
+   ]
+  },
+  {
+   "camera": "PKLot__pucpr",
+   "box": [
+    1220,
+    130,
+    1280,
+    180
+   ]
+  },
+  {
+   "camera": "PKLot__ufpr05",
+   "box": [
+    1084,
+    14,
+    1152,
+    70
+   ]
+  },
+  {
+   "camera": "PKLot__pucpr",
+   "box": [
+    1140,
+    289,
+    1201,
+    348
+   ]
+  },
+  {
+   "camera": "PKLot__pucpr",
+   "box": [
+    1103,
+    169,
+    1145,
+    220
+   ]
+  },
+  {
+   "camera": "PKLot__ufpr05",
+   "box": [
+    1175,
+    340,
+    1252,
+    417
+   ]
+  },
+  {
+   "camera": "PKLot__ufpr05",
+   "box": [
+    0,
+    17,
+    78,
+    72
+   ]
+  },
+  {
+   "camera": "PKLot__ufpr05",
+   "box": [
+    1150,
+    18,
+    1226,
+    80
+   ]
+  },
+  {
+   "camera": "PKLot__pucpr",
+   "box": [
+    337,
+    281,
+    377,
+    329
+   ]
+  },
+  {
+   "camera": "PKLot__ufpr05",
+   "box": [
+    1211,
+    83,
+    1280,
+    155
+   ]
+  },
+  {
+   "camera": "PKLot__pucpr",
+   "box": [
+    1062,
+    40,
+    1100,
+    84
+   ]
+  },
+  {
+   "camera": "PKLot__pucpr",
+   "box": [
+    1132,
+    131,
+    1185,
+    183
+   ]
+  },
+  {
+   "camera": "PKLot__pucpr",
+   "box": [
+    1109,
+    68,
+    1157,
+    113
+   ]
+  },
+  {
+   "camera": "PKLot__pucpr",
+   "box": [
+    1126,
+    161,
+    1197,
+    219
+   ]
+  },
+  {
+   "camera": "PKLot__pucpr",
+   "box": [
+    1236,
+    87,
+    1280,
+    132
+   ]
+  },
+  {
+   "camera": "PKLot__pucpr",
+   "box": [
+    1187,
+    68,
+    1236,
+    120
+   ]
+  },
+  {
+   "camera": "PKLot__pucpr",
+   "box": [
+    1083,
+    10,
+    1133,
+    66
+   ]
+  }
+ ]
+}
